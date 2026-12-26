@@ -1,0 +1,29 @@
+name: Contribution grid snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#5c82a2&color_dots=#f4f4f5,#d9e3ee,#9db5cf,#5c82a2,#3f5e72
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#9db5cf&color_dots=#09090b,#1c2a38,#3f5e72,#5c82a2,#c0cfe1
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

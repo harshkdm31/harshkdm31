@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 128" width="1000" height="128" role="img" aria-label="Footer">
+<title>Footer</title>
+<defs>
+<linearGradient id="panel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0e0e14"/><stop offset="100%" stop-color="#050508"/></linearGradient>
+<linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity=".08"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0c0c0e"/><stop offset="100%" stop-color="#050508"/></linearGradient>
+<linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#8180a7" stop-opacity=".55"/><stop offset="50%" stop-color="#799aba" stop-opacity=".45"/><stop offset="100%" stop-color="#4e848c" stop-opacity=".45"/></linearGradient>
+<linearGradient id="w2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#9a94b8" stop-opacity=".3"/><stop offset="60%" stop-color="#9db5cf" stop-opacity=".3"/><stop offset="100%" stop-color="#4e848c" stop-opacity=".35"/></linearGradient>
+<clipPath id="fc"><rect width="1000" height="128" rx="14"/></clipPath>
+<style>
+.sans{font-family:'Inter',-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;} .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;}
+.hdr{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;font-size:11px;letter-spacing:2px;font-weight:700;}
+.meta{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;font-size:9.5px;letter-spacing:1.4px;fill:#71717a;}
+.dot{animation:dp 2.4s ease-in-out infinite;} @keyframes dp{0%,100%{opacity:1}50%{opacity:.3}}
+.tw{animation:tw 2.8s ease-in-out infinite;} @keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
+.b-pulse{animation:bp 3.4s ease-in-out infinite;} @keyframes bp{0%,100%{stroke-opacity:.32}50%{stroke-opacity:.92}}
+.blink{animation:bl 1.1s step-end infinite;} @keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.wv{animation:wv 9s ease-in-out infinite alternate;} @keyframes wv{from{transform:translateX(0)}to{transform:translateX(-40px)}}</style>
+</defs>
+
+<g clip-path="url(#fc)"><rect width="1000" height="128" fill="url(#fbg)"/>
+<path class="wv" d="M -40 106 C 160 80 320 86 520 102 S 860 86 1060 76 V 128 H -40 Z" fill="url(#w1)" opacity=".7"/>
+<path d="M -40 116 C 200 100 380 112 560 118 S 880 100 1060 94 V 128 H -40 Z" fill="url(#w2)"/></g>
+<rect x=".5" y=".5" width="999" height="127" rx="13.5" fill="none" stroke="#27272a"/>
+<g opacity=".5"><path d="M 44 34 L 67 48 L 88 55 L 109 47" fill="none" stroke="#c0cfe1" stroke-width="1" stroke-dasharray="2 3"/><circle cx="44" cy="34" r="1.9" fill="#c0cfe1" class="dot" style="animation-delay:0.0s"/><circle cx="67" cy="48" r="2.2" fill="#ffffff" class="dot" style="animation-delay:0.6s"/><circle cx="88" cy="55" r="1.9" fill="#c0cfe1" class="dot" style="animation-delay:1.2s"/><circle cx="109" cy="47" r="2.2" fill="#ffffff" class="dot" style="animation-delay:1.8s"/><path d="M 109 40 L 110 46 L 116 47 L 110 48 L 109 54 L 108 48 L 102 47 L 108 46 Z" fill="#fff" class="tw"/></g>
+<g opacity=".5"><path d="M 870 30 L 902 44 L 923 31 L 954 38" fill="none" stroke="#9ac1c6" stroke-width="1" stroke-dasharray="2 3"/><circle cx="870" cy="30" r="1.9" fill="#9ac1c6" class="dot" style="animation-delay:0.0s"/><circle cx="902" cy="44" r="2.2" fill="#ffffff" class="dot" style="animation-delay:0.6s"/><circle cx="923" cy="31" r="1.9" fill="#9ac1c6" class="dot" style="animation-delay:1.2s"/><circle cx="954" cy="38" r="2.2" fill="#ffffff" class="dot" style="animation-delay:1.8s"/><path d="M 954 31 L 955 37 L 961 38 L 955 39 L 954 45 L 953 39 L 947 38 L 953 37 Z" fill="#fff" class="tw"/></g>
+<text x="500" y="38" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="3" fill="#c0cfe1">✦  HARSH KADAM  ·  MUMBAI  ✦</text>
+<text x="500" y="64" text-anchor="middle" class="sans" font-size="16" font-style="italic" fill="#e4e4e7">From theory to implementation: engineering intelligent systems.</text>
+<text x="500" y="88" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="2" fill="#71717a">HARSHKDM31 · APPLIED AI · AGENTIC SYSTEMS · SECURE SOFTWARE</text>
+</svg>

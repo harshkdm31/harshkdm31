@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 40" width="1000" height="40" role="img" aria-label="Live telemetry">
+<title>Live telemetry</title>
+<defs>
+<linearGradient id="panel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0e0e14"/><stop offset="100%" stop-color="#050508"/></linearGradient>
+<linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity=".08"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="bb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#09090b"/><stop offset="50%" stop-color="#0a0b0b"/><stop offset="100%" stop-color="#09090b"/></linearGradient>
+<linearGradient id="bm" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#799aba" stop-opacity="0"/><stop offset="50%" stop-color="#9db5cf" stop-opacity=".18"/><stop offset="100%" stop-color="#799aba" stop-opacity="0"/></linearGradient>
+<clipPath id="bc"><rect width="1000" height="40" rx="8"/></clipPath>
+<style>
+.sans{font-family:'Inter',-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;} .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;}
+.hdr{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;font-size:11px;letter-spacing:2px;font-weight:700;}
+.meta{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;font-size:9.5px;letter-spacing:1.4px;fill:#71717a;}
+.dot{animation:dp 2.4s ease-in-out infinite;} @keyframes dp{0%,100%{opacity:1}50%{opacity:.3}}
+.tw{animation:tw 2.8s ease-in-out infinite;} @keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
+.b-pulse{animation:bp 3.4s ease-in-out infinite;} @keyframes bp{0%,100%{stroke-opacity:.32}50%{stroke-opacity:.92}}
+.blink{animation:bl 1.1s step-end infinite;} @keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.tag{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;font-size:10px;letter-spacing:1.4px;fill:#a1a1aa;} .acc{fill:#c0cfe1;font-weight:700;}
+.beam{animation:bm 5.5s ease-in-out infinite;} @keyframes bm{0%{transform:translateX(-240px)}100%{transform:translateX(1040px)}}</style>
+</defs>
+
+<g clip-path="url(#bc)"><rect width="1000" height="40" fill="url(#bb)"/><rect width="220" height="40" fill="url(#bm)" class="beam"/></g>
+<rect x=".5" y=".5" width="999" height="39" rx="7.5" fill="none" stroke="#27272a"/>
+<circle cx="24" cy="20.5" r="3" fill="#799aba" class="dot"/><text x="36" y="24" class="tag"><tspan class="acc">LIVE TELEMETRY</tspan> · APPLIED AI · AGENTIC SYSTEMS · CYBERSECURITY · EVOLUTIONARY COMPUTING</text>
+<circle cx="774" cy="20.5" r="2.6" fill="#9ac1c6" class="dot" style="animation-delay:1.1s"/><text x="976" y="24" text-anchor="end" class="tag"><tspan class="acc">MUMBAI, MH · IST UTC+05:30</tspan></text>
+</svg>
