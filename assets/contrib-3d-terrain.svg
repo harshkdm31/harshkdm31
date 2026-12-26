@@ -420,7 +420,7 @@
 <polygon points="748.6,436.3 755.0,439.3 755.0,441.3 748.6,438.3" fill="#0d0f13"/><polygon points="755.0,439.3 761.4,436.3 761.4,438.3 755.0,441.3" fill="#090a0d"/><polygon points="755.0,433.3 761.4,436.3 755.0,439.3 748.6,436.3" fill="#14161c"/>
 <polygon points="790.1,438.9 796.5,441.9 796.5,443.9 790.1,440.9" fill="#0d0f13"/><polygon points="796.5,441.9 802.9,438.9 802.9,440.9 796.5,443.9" fill="#090a0d"/><polygon points="796.5,435.9 802.9,438.9 796.5,441.9 790.1,438.9" fill="#14161c"/>
 <polygon points="762.6,440.7 769.0,443.7 769.0,445.7 762.6,442.7" fill="#0d0f13"/><polygon points="769.0,443.7 775.4,440.7 775.4,442.7 769.0,445.7" fill="#090a0d"/><polygon points="769.0,437.7 775.4,440.7 769.0,443.7 762.6,440.7" fill="#14161c"/>
-<polygon points="776.6,417.6 783.0,420.6 783.0,450.1 776.6,447.1" fill="#655d8c"/><polygon points="783.0,420.6 789.4,417.6 789.4,447.1 783.0,450.1" fill="#484264"/><polygon points="783.0,414.6 789.4,417.6 783.0,420.6 776.6,417.6" fill="#9a94b8"/>
+<polygon points="776.6,407.2 783.0,410.2 783.0,450.1 776.6,447.1" fill="#5c82a2"/><polygon points="783.0,410.2 789.4,407.2 789.4,447.1 783.0,450.1" fill="#3f5e72"/><polygon points="783.0,404.2 789.4,407.2 783.0,410.2 776.6,407.2" fill="#799aba"/>
 <path d="M 346.0 218.7 L 627.0 296.1 L 697.5 322.6 L 837.0 334.2" fill="none" stroke="#c0cfe1" stroke-opacity=".7" stroke-width="1.1" class="pk"/>
 <circle cx="346.0" cy="218.7" r="2.4" fill="#fff" class="tw"/>
 <circle cx="627.0" cy="296.1" r="2.4" fill="#fff" class="tw"/>
@@ -432,7 +432,7 @@
 </g>
 <rect x=".75" y=".75" width="998.5" height="488.5" rx="13.5" fill="none" stroke="#799aba" stroke-width="1.3" class="b-pulse"/>
 <circle cx="22" cy="26" r="3.8" fill="#799aba" class="dot"/><text x="34" y="30" class="hdr" fill="#c0cfe1">3D CONTRIBUTION TERRAIN · 52 WEEKS</text>
-<text x="978" y="30" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1" fill="#a1a1aa">TOTAL <tspan fill="#fafafa" font-weight="700">154</tspan> · ACTIVE DAYS <tspan fill="#fafafa" font-weight="700">31</tspan> · PEAK <tspan fill="#fafafa" font-weight="700">33</tspan></text>
+<text x="978" y="30" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1" fill="#a1a1aa">TOTAL <tspan fill="#fafafa" font-weight="700">156</tspan> · ACTIVE DAYS <tspan fill="#fafafa" font-weight="700">31</tspan> · PEAK <tspan fill="#fafafa" font-weight="700">33</tspan></text>
 <text x="22" y="472" class="meta">INTENSITY</text>
 <rect x="96" y="463" width="14" height="10" rx="2" fill="#14161c" stroke="#27272a"/>
 <rect x="116" y="463" width="14" height="10" rx="2" fill="#9a94b8" stroke="#27272a"/>
