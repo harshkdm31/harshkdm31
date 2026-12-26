@@ -15,9 +15,9 @@
 <p align="center">
   <a href="https://github.com/harshkdm31?tab=followers"><img src="https://img.shields.io/github/followers/harshkdm31?style=flat-square&label=Followers&labelColor=09090b&color=18181b" alt="Followers"/></a>&nbsp;
   <a href="https://github.com/harshkdm31?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fharshkdm31&query=%24.public_repos&label=Repos&style=flat-square&labelColor=09090b&color=18181b" alt="Repositories"/></a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=harshkdm31&style=flat-square&label=Views&color=3f5e72" alt="Profile views"/>&nbsp;
-  <a href="https://www.linkedin.com/in/harsh-kadam-320455331"><img src="https://img.shields.io/badge/LinkedIn-Connect-3f5e72?style=flat-square&labelColor=09090b" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:harsh.kadam3105@gmail.com"><img src="https://img.shields.io/badge/Email-harsh.kadam3105-18181b?style=flat-square&labelColor=09090b" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=harshkdm31&style=flat-square&label=Profile%20views&color=3f5e72" alt="Profile views"/>&nbsp;
+  <a href="https://www.linkedin.com/in/harsh-kadam-320455331"><img src="https://img.shields.io/badge/LinkedIn-Connect-3f5e72?style=flat-square&labelColor=09090b&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZmlsbD0nd2hpdGUnIGQ9J00yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Jy8%2BPC9zdmc%2B" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:harsh.kadam3105@gmail.com"><img src="https://img.shields.io/badge/Email-harsh.kadam3105%40gmail.com-18181b?style=flat-square&labelColor=09090b&logo=gmail&logoColor=white" alt="Email harsh.kadam3105@gmail.com"/></a>
 </p>
 
 <img src="./assets/telemetry-bar.svg" alt="Live telemetry: Applied AI · Agentic Systems · Cybersecurity · Evolutionary Computing" width="100%" />
