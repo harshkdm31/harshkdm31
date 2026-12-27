@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-label="Engineering stack matrix">
+<title>Engineering stack matrix</title>
+<defs>
+<linearGradient id="panel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0e0e14"/><stop offset="100%" stop-color="#050508"/></linearGradient>
+<linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity=".08"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+<style>
+.sans{font-family:'Inter',-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;} .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;}
+.hdr{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;font-size:11px;letter-spacing:2px;font-weight:700;}
+.meta{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;font-size:9.5px;letter-spacing:1.4px;fill:#71717a;}
+.dot{animation:dp 2.4s ease-in-out infinite;} @keyframes dp{0%,100%{opacity:1}50%{opacity:.3}}
+.tw{animation:tw 2.8s ease-in-out infinite;} @keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
+.b-pulse{animation:bp 3.4s ease-in-out infinite;} @keyframes bp{0%,100%{stroke-opacity:.32}50%{stroke-opacity:.92}}
+.blink{animation:bl 1.1s step-end infinite;} @keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+
+<defs><linearGradient id="topm0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="491.5" y2="0"><stop offset="0%" stop-color="#9a94b8"/><stop offset="100%" stop-color="#baabc7"/></linearGradient><clipPath id="cpm0"><rect width="491.5" height="174" rx="14"/></clipPath></defs><g transform="translate(0.0,0)"><g clip-path="url(#cpm0)"><rect width="491.5" height="174" fill="url(#panel)"/><rect width="491.5" height="3.5" fill="url(#topm0)"/><rect width="79" height="174" fill="url(#sheen)" style="animation:swm0 6s ease-in-out infinite"/><style>@keyframes swm0{0%{transform:translateX(-79px)}60%,100%{transform:translateX(511.5px)}}</style></g><rect x=".75" y=".75" width="490.0" height="172.5" rx="13.5" fill="none" stroke="#9a94b8" stroke-width="1.3" class="b-pulse"/></g>
+<g transform="translate(0.0,0)">
+<circle cx="22" cy="30" r="3.8" fill="#9a94b8" class="dot"/><text x="34" y="34" class="hdr" fill="#d3d1e1">ML &amp; INTELLIGENT SYSTEMS</text><text x="473.5" y="34" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#52525b">01</text>
+<line x1="18" y1="48" x2="474" y2="48" stroke="#18181b"/>
+<rect x="18" y="60" width="72" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="31" cy="73" r="3" fill="#3b82f6"/><text x="41" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">Python</text>
+<rect x="98.2" y="60" width="112" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="111.2" cy="73" r="3" fill="#a88d58"/><text x="121.2" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">scikit-learn</text>
+<rect x="218.60000000000002" y="60" width="72" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="231.60000000000002" cy="73" r="3" fill="#9a94b8"/><text x="241.60000000000002" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">Pandas</text>
+<rect x="298.8" y="60" width="66" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="311.8" cy="73" r="3" fill="#4e848c"/><text x="321.8" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">NumPy</text>
+<rect x="372.3" y="60" width="59" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="385.3" cy="73" r="3" fill="#c0cfe1"/><text x="395.3" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">SHAP</text>
+<rect x="18" y="96" width="99" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="31" cy="109" r="3" fill="#c2b787"/><text x="41" y="113" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">Matplotlib</text>
+<rect x="125.0" y="96" width="72" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="138.0" cy="109" r="3" fill="#34d399"/><text x="148.0" y="113" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">Plotly</text>
+<rect x="205.2" y="96" width="92" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="218.2" cy="109" r="3" fill="#799aba"/><text x="228.2" y="113" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">Streamlit</text>
+<text x="18" y="146" class="meta">MODEL LAYER</text><text x="474" y="146" text-anchor="end" class="meta">INFERENCE · ANALYTICS</text>
+<rect x="18" y="155" width="456" height="5" rx="2.5" fill="#18181b"/><rect x="18" y="155" width="392" height="5" rx="2.5" fill="url(#topm0)"/>
+</g>
+<defs><linearGradient id="topm1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="491.5" y2="0"><stop offset="0%" stop-color="#4e848c"/><stop offset="100%" stop-color="#9ac1c6"/></linearGradient><clipPath id="cpm1"><rect width="491.5" height="174" rx="14"/></clipPath></defs><g transform="translate(508.5,0)"><g clip-path="url(#cpm1)"><rect width="491.5" height="174" fill="url(#panel)"/><rect width="491.5" height="3.5" fill="url(#topm1)"/><rect width="79" height="174" fill="url(#sheen)" style="animation:swm1 7s ease-in-out infinite"/><style>@keyframes swm1{0%{transform:translateX(-79px)}60%,100%{transform:translateX(511.5px)}}</style></g><rect x=".75" y=".75" width="490.0" height="172.5" rx="13.5" fill="none" stroke="#4e848c" stroke-width="1.3" class="b-pulse"/></g>
+<g transform="translate(508.5,0)">
+<circle cx="22" cy="30" r="3.8" fill="#4e848c" class="dot"/><text x="34" y="34" class="hdr" fill="#9ac1c6">BACKEND &amp; DEVELOPMENT</text><text x="473.5" y="34" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#52525b">02</text>
+<line x1="18" y1="48" x2="474" y2="48" stroke="#18181b"/>
+<rect x="18" y="60" width="79" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="31" cy="73" r="3" fill="#34d399"/><text x="41" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">FastAPI</text>
+<rect x="104.9" y="60" width="66" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="117.9" cy="73" r="3" fill="#3b82f6"/><text x="127.9" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">MySQL</text>
+<rect x="178.4" y="60" width="72" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="191.4" cy="73" r="3" fill="#9ac1c6"/><text x="201.4" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">SQLite</text>
+<rect x="258.6" y="60" width="79" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="271.6" cy="73" r="3" fill="#a88d58"/><text x="281.6" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">Uvicorn</text>
+<rect x="345.5" y="60" width="72" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="358.5" cy="73" r="3" fill="#3b82f6"/><text x="368.5" y="77" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">Docker</text>
+<rect x="18" y="96" width="52" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="31" cy="109" r="3" fill="#799aba"/><text x="41" y="113" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">Git</text>
+<rect x="78.1" y="96" width="72" height="26" rx="7" fill="#12121a" stroke="#27272a"/><circle cx="91.1" cy="109" r="3" fill="#d3d1e1"/><text x="101.1" y="113" class="mono" font-size="11" font-weight="500" fill="#f4f4f5">GitHub</text>
+<text x="18" y="146" class="meta">SERVICE LAYER</text><text x="474" y="146" text-anchor="end" class="meta">API · CONTAINERS</text>
+<rect x="18" y="155" width="456" height="5" rx="2.5" fill="#18181b"/><rect x="18" y="155" width="374" height="5" rx="2.5" fill="url(#topm1)"/>
+</g>
+<defs><clipPath id="cf"><rect width="1000" height="36" rx="10"/></clipPath><linearGradient id="fs" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#799aba" stop-opacity="0"/><stop offset="50%" stop-color="#9db5cf" stop-opacity=".22"/><stop offset="100%" stop-color="#4e848c" stop-opacity="0"/></linearGradient></defs>
+<g transform="translate(0,192)"><g clip-path="url(#cf)"><rect width="1000" height="36" fill="url(#panel)"/><rect width="220" height="36" fill="url(#fs)" style="animation:fb 6s ease-in-out infinite"/></g><style>@keyframes fb{0%{transform:translateX(-220px)}100%{transform:translateX(1040px)}}</style><rect x=".5" y=".5" width="999" height="35" rx="9.5" fill="none" stroke="#27272a"/><circle cx="24" cy="18" r="3" fill="#10b981" class="dot"/><text x="36" y="22" class="mono" font-size="10.5" letter-spacing="1.2" fill="#a1a1aa"><tspan fill="#c0cfe1" font-weight="700">CORE LANGUAGES</tspan> · Python · C · Java · JavaScript · SQL · HTML5 · CSS3</text></g>
+</svg>
