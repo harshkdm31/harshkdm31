@@ -39,7 +39,7 @@
 ### 02 · Engineering Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,java,js,html,css,mysql,postgres,sqlite,fastapi,sklearn,prisma,docker,linux,git,github&perline=8&theme=dark" alt="Python, C, Java, JavaScript, HTML, CSS, SQL, PostgreSQL, SQLite, FastAPI, scikit-learn, Prisma, Docker, Linux, Git, GitHub" width="88%" />
+  <img src="https://skillicons.dev/icons?i=py,c,java,js,html,css,mysql,sqlite,fastapi,sklearn,docker,git,github&perline=7&theme=dark" alt="Python, C, Java, JavaScript, HTML, CSS, MySQL, SQLite, FastAPI, scikit-learn, Docker, Git, GitHub" width="88%" />
 </div>
 
 <br/>
