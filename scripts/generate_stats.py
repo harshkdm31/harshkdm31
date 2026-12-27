@@ -269,7 +269,7 @@ def terrain(s):
 <radialGradient id="tn1" cx="72%" cy="22%" r="48%"><stop offset="0%" stop-color="{ROSE}" stop-opacity=".22"/><stop offset="50%" stop-color="{ROSE_DD}" stop-opacity=".08"/><stop offset="100%" stop-color="#050608" stop-opacity="0"/></radialGradient>
 <radialGradient id="tn2" cx="30%" cy="20%" r="40%"><stop offset="0%" stop-color="{VIOLET}" stop-opacity=".16"/><stop offset="100%" stop-color="#050608" stop-opacity="0"/></radialGradient>
 <radialGradient id="tcore" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff"/><stop offset="32%" stop-color="{ROSE_L}" stop-opacity=".9"/><stop offset="65%" stop-color="{ROSE}" stop-opacity=".35"/><stop offset="100%" stop-color="{ROSE}" stop-opacity="0"/></radialGradient>
-<linearGradient id="tsky" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="{VIOLET_L}" stop-opacity=".6"/><stop offset="50%" stop-color="{ROSE}" stop-opacity=".9"/><stop offset="100%" stop-color="{ROSE_L}"/></linearGradient>
+<linearGradient id="tsky" gradientUnits="userSpaceOnUse" x1="290" y1="0" x2="400" y2="0"><stop offset="0%" stop-color="{VIOLET_L}" stop-opacity=".6"/><stop offset="50%" stop-color="{ROSE}" stop-opacity=".9"/><stop offset="100%" stop-color="{ROSE_L}"/></linearGradient>
 <clipPath id="tc"><rect width="{W}" height="{H}" rx="14"/></clipPath>"""
     css = ".pk{stroke-dasharray:3 5;animation:pk 30s linear infinite;} @keyframes pk{to{stroke-dashoffset:-160}}"
     o = [svg_open(W, H, "3D contribution terrain, last 52 weeks", css, defs)]
