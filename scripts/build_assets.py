@@ -21,8 +21,8 @@ IDENTITY = [
     ("Role", "AI/ML Engineer · Software Developer"),
     ("Focus", "Agentic AI · Intelligent Systems"),
     ("Base", "Mumbai, Maharashtra · IST"),
-    ("Runtime", "FastAPI · PostgreSQL · Docker"),
-    ("ML Stack", "scikit-learn · SHAP · Gemini API"),
+    ("Runtime", "FastAPI · MySQL · Docker"),
+    ("ML Stack", "scikit-learn · Pandas · SHAP"),
     ("Active", "GenoScript-PGx → ClinPGx integration"),
     ("Links", "github.com/harshkdm31"),
 ]
@@ -40,13 +40,13 @@ DOMAINS = [
 STATUS = [("COLLAB", "OPEN TO COLLABORATION", "#34d399"), ("MODE", "THEORY → IMPLEMENTATION", ROSE_L), ("BUILD", "SYSTEMS OPERATIONAL", CYAN_L)]
 
 MATRIX = [
-    ("ML & AGENTIC AI", (VIOLET, "#baabc7"), VIOLET_L, "01",
-     [("Python", "#3b82f6"), ("scikit-learn", AMBER), ("Pandas", VIOLET), ("NumPy", CYAN), ("Gemini API", ROSE),
-      ("Multi-Agent", VIOLET_L), ("SHAP", ROSE_L), ("NetworkX", CYAN_L), ("Plotly", "#34d399")],
-     ("MODEL LAYER", "INFERENCE · AGENTS"), .86),
-    ("BACKEND & TOOLING", (CYAN, CYAN_L), CYAN_L, "02",
-     [("FastAPI", "#34d399"), ("Streamlit", ROSE), ("PostgreSQL", "#3b82f6"), ("SQLite", CYAN_L), ("Prisma", VIOLET_L),
-      ("Uvicorn", AMBER), ("Docker", "#3b82f6"), ("Linux", AMBER_L), ("Git", ROSE)],
+    ("ML & INTELLIGENT SYSTEMS", (VIOLET, "#baabc7"), VIOLET_L, "01",
+     [("Python", "#3b82f6"), ("scikit-learn", AMBER), ("Pandas", VIOLET), ("NumPy", CYAN),
+      ("SHAP", ROSE_L), ("Matplotlib", AMBER_L), ("Plotly", "#34d399"), ("Streamlit", ROSE)],
+     ("MODEL LAYER", "INFERENCE · ANALYTICS"), .86),
+    ("BACKEND & DEVELOPMENT", (CYAN, CYAN_L), CYAN_L, "02",
+     [("FastAPI", "#34d399"), ("MySQL", "#3b82f6"), ("SQLite", CYAN_L), ("Uvicorn", AMBER),
+      ("Docker", "#3b82f6"), ("Git", ROSE), ("GitHub", VIOLET_L)],
      ("SERVICE LAYER", "API · CONTAINERS"), .82),
 ]
 CORE_LANGS = "Python · C · Java · JavaScript · SQL · HTML5 · CSS3"
