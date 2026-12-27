@@ -31,7 +31,7 @@
 ### 01 · System Identity
 
 <div align="center">
-  <img src="./assets/system-identity.svg" alt="neofetch profile and research domains" width="100%" />
+  <img src="./assets/system-identity.svg?v=2" alt="neofetch profile and research domains" width="100%" />
 </div>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
@@ -45,7 +45,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/stack-matrix.svg" alt="ML & agentic AI, backend & tooling" width="100%" />
+  <img src="./assets/stack-matrix.svg?v=2" alt="ML & intelligent systems, backend & development" width="100%" />
 </div>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
@@ -75,7 +75,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/contrib-3d-terrain.svg" alt="3D contribution terrain of the last 52 weeks under the HK and Virgo constellations" width="100%" />
+  <img src="./assets/contrib-3d-terrain.svg?v=2" alt="3D contribution terrain of the last 52 weeks under the HK and Virgo constellations" width="100%" />
 </div>
 
 <div align="center">
