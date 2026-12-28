@@ -396,7 +396,7 @@
 <polygon points="802.6,411.5 809.0,414.5 809.0,416.5 802.6,413.5" fill="#0d0f13"/><polygon points="809.0,414.5 815.4,411.5 815.4,413.5 809.0,416.5" fill="#090a0d"/><polygon points="809.0,408.5 815.4,411.5 809.0,414.5 802.6,411.5" fill="#14161c"/>
 <polygon points="706.1,412.8 712.5,415.8 712.5,417.8 706.1,414.8" fill="#0d0f13"/><polygon points="712.5,415.8 718.9,412.8 718.9,414.8 712.5,417.8" fill="#090a0d"/><polygon points="712.5,409.8 718.9,412.8 712.5,415.8 706.1,412.8" fill="#14161c"/>
 <polygon points="775.1,413.4 781.5,416.4 781.5,418.4 775.1,415.4" fill="#0d0f13"/><polygon points="781.5,416.4 787.9,413.4 787.9,415.4 781.5,418.4" fill="#090a0d"/><polygon points="781.5,410.4 787.9,413.4 781.5,416.4 775.1,413.4" fill="#14161c"/>
-<polygon points="844.1,350.6 850.5,353.6 850.5,419.1 844.1,416.1" fill="#799aba"/><polygon points="850.5,353.6 856.9,350.6 856.9,416.1 850.5,419.1" fill="#5c82a2"/><polygon points="850.5,347.6 856.9,350.6 850.5,353.6 844.1,350.6" fill="#c0cfe1"/>
+<polygon points="844.1,339.1 850.5,342.1 850.5,419.1 844.1,416.1" fill="#c0cfe1"/><polygon points="850.5,342.1 856.9,339.1 856.9,416.1 850.5,419.1" fill="#799aba"/><polygon points="850.5,336.1 856.9,339.1 850.5,342.1 844.1,339.1" fill="#eef3f8"/>
 <polygon points="678.6,414.6 685.0,417.6 685.0,419.6 678.6,416.6" fill="#0d0f13"/><polygon points="685.0,417.6 691.4,414.6 691.4,416.6 685.0,419.6" fill="#090a0d"/><polygon points="685.0,411.6 691.4,414.6 685.0,417.6 678.6,414.6" fill="#14161c"/>
 <polygon points="747.6,415.2 754.0,418.2 754.0,420.2 747.6,417.2" fill="#0d0f13"/><polygon points="754.0,418.2 760.4,415.2 760.4,417.2 754.0,420.2" fill="#090a0d"/><polygon points="754.0,412.2 760.4,415.2 754.0,418.2 747.6,415.2" fill="#14161c"/>
 <polygon points="816.6,342.1 823.0,345.1 823.0,420.9 816.6,417.9" fill="#c0cfe1"/><polygon points="823.0,345.1 829.4,342.1 829.4,417.9 823.0,420.9" fill="#799aba"/><polygon points="823.0,339.1 829.4,342.1 823.0,345.1 816.6,342.1" fill="#eef3f8"/>
@@ -427,7 +427,7 @@
 </g>
 <rect x=".75" y=".75" width="998.5" height="488.5" rx="13.5" fill="none" stroke="#799aba" stroke-width="1.3" class="b-pulse"/>
 <circle cx="22" cy="26" r="3.8" fill="#799aba" class="dot"/><text x="34" y="30" class="hdr" fill="#c0cfe1">3D CONTRIBUTION TERRAIN · 52 WEEKS</text>
-<text x="978" y="30" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1" fill="#a1a1aa">TOTAL <tspan fill="#fafafa" font-weight="700">214</tspan> · ACTIVE DAYS <tspan fill="#fafafa" font-weight="700">33</tspan> · PEAK <tspan fill="#fafafa" font-weight="700">39</tspan></text>
+<text x="978" y="30" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1" fill="#a1a1aa">TOTAL <tspan fill="#fafafa" font-weight="700">230</tspan> · ACTIVE DAYS <tspan fill="#fafafa" font-weight="700">33</tspan> · PEAK <tspan fill="#fafafa" font-weight="700">39</tspan></text>
 <text x="22" y="472" class="meta">INTENSITY</text>
 <rect x="96" y="463" width="14" height="10" rx="2" fill="#14161c" stroke="#27272a"/>
 <rect x="116" y="463" width="14" height="10" rx="2" fill="#9a94b8" stroke="#27272a"/>
